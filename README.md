@@ -3,6 +3,6 @@ Gunakan akun berikut untuk masuk ke sistem sebagai **Admin**:
 
 
 
-Email : Admin@example.com
+Email : admin@example.com
 Password : password123
 
